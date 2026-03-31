@@ -1,0 +1,36 @@
+.footer {
+  margin-top: 30px;
+  padding: 60px 0;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(15,23,42,0.96), rgba(2,6,23,1));
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: rgba(99, 102, 241, 0.18);
+  filter: blur(80px);
+  left: -60px;
+  top: -50px;
+}
+
+.footer h3 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin: 8px 0;
+  color: rgba(255,255,255,0.78);
+}
+
+.footer-small {
+  font-size: 14px;
+  opacity: 0.55;
+}

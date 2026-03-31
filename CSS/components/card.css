@@ -1,0 +1,82 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.card {
+  flex-basis: 320px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255,255,255,0.78);
+  border: 1px solid rgba(255,255,255,0.75);
+  backdrop-filter: blur(14px);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 28px 60px rgba(15, 23, 42, 0.14);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-tag {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 14px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(79, 70, 229, 0.10);
+  color: #4338ca;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.card h3 {
+  margin: 0 0 14px 0;
+  font-size: 30px;
+  line-height: 1.1;
+  color: #0f172a;
+}
+
+.card p {
+  margin: 0 0 22px 0;
+  color: #475569;
+  flex-grow: 1;
+}
+
+.card .btn-blue {
+  align-self: flex-start;
+}
+
+@media (max-width: 760px) {
+  .cards {
+    gap: 18px;
+  }
+
+  .card h3 {
+    font-size: 26px;
+  }
+
+  .card img {
+    height: 200px;
+  }
+}

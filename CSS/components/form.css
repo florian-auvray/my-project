@@ -1,0 +1,66 @@
+.form-wrapper {
+  background: rgba(255,255,255,0.76);
+  border: 1px solid rgba(255,255,255,0.70);
+  backdrop-filter: blur(14px);
+  border-radius: 28px;
+  padding: 42px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.10);
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.form-intro {
+  max-width: 680px;
+  margin: 0 auto 28px auto;
+}
+
+.form-badge {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(79, 70, 229, 0.10);
+  color: #4338ca;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.form-wrapper h3 {
+  font-size: 34px;
+  line-height: 1.15;
+  margin-bottom: 14px;
+  color: #0f172a;
+}
+
+.form-wrapper p {
+  color: #475569;
+  margin: 0;
+}
+
+.form-actions {
+  margin: 30px 0 18px 0;
+}
+
+.form-btn {
+  padding: 16px 34px;
+  font-size: 16px;
+}
+
+.form-note {
+  font-size: 14px;
+  color: #64748b;
+}
+
+@media (max-width: 760px) {
+  .form-wrapper {
+    padding: 28px 20px;
+    border-radius: 22px;
+  }
+
+  .form-wrapper h3 {
+    font-size: 28px;
+  }
+}
